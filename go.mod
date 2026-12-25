@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	cloud.google.com/go/kms v1.37.0
-	github.com/aws/aws-sdk-go-v2 v1.50.0
+	github.com/aws/aws-sdk-go-v2 v1.51.1
 	github.com/aws/aws-sdk-go-v2/config v1.34.0
 	github.com/aws/aws-sdk-go-v2/credentials v1.22.0
 	github.com/aws/aws-sdk-go-v2/service/kms v1.63.2
@@ -48,7 +48,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/signin v1.16.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.0 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.0 // indirect
-	github.com/aws/smithy-go v1.30.1 // indirect
+	github.com/aws/smithy-go v1.31.2 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/boltdb/bolt v1.3.1 // indirect
 	github.com/cenkalti/backoff/v4 v4.3.0 // indirect
